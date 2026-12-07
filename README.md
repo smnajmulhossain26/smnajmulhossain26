@@ -53,6 +53,13 @@
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
 ![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white)
 
+## 💻 Top Languages
+
+![Java](https://img.shields.io/badge/Java-98.1%25-b07219?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-1.9%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+*GitHub-এ থাকা কোডের হিসাব অনুযায়ী (আপডেট: ৭ ডিসেম্বর ২০২৬)*
+
 ## 📊 GitHub Stats
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=smnajmulhossain26&theme=tokyonight)
