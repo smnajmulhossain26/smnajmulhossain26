@@ -1,7 +1,7 @@
 # 👋 Hi, I'm S M Najmul Hossain
 
 
-### 🎓 DIU Student | 💻 Aspiring Web Developer | 🎬 Facebook Digital Creator
+### 🎓 DIU Student | 💻 Software, Web & App Developer | 🛡️ Cybersecurity | 📈 Digital Marketing | 🎬 Facebook Digital Creator · Personal Blog & Lifestyle
 
 
 📍 Currently in Dhaka, Bangladesh · 🏠 Home: Sirajganj
@@ -11,9 +11,11 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Student at Dhaka International University (DIU) since July 2023 — 4th year running, 3 years completed
-- 🎬 Verified Facebook digital creator — funny Bangla village stories, football, travel & village life
-- 🌱 Currently learning **Web Development** and **Cybersecurity & Ethical Hacking**
+- 🎓 Student at Dhaka International University (DIU) — Computer Science and Engineering, since July 2023 — 4th year running, 3 years completed
+- 💻 Software, Web & App Developer — currently building an app
+- 🛡️ Into Cybersecurity & Ethical Hacking — can handle basic security work
+- 📈 Digital Marketing
+- 🎬 Verified Facebook digital creator — Personal Blog, Lifestyle, funny Bangla village stories, football, travel & village life
 - ⚽ Love cricket, football, travelling & video games
 
 ## 🧾 Bio Data
@@ -22,6 +24,7 @@
 - **Home district:** Sirajganj
 - **Currently living in:** Dhaka, Bangladesh
 - **University:** Dhaka International University (DIU)
+- **Department:** Computer Science and Engineering (CSE)
 - **Year:** 4th year running, 3 years completed (admitted July 2023)
 
 ## 🚀 My Projects
