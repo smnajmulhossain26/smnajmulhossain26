@@ -47,13 +47,7 @@
 
 ## 📊 GitHub Stats
 
-![Najmul's GitHub stats](https://github-readme-stats.vercel.app/api?username=smnajmulhossain26&show_icons=true&theme=tokyonight&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=smnajmulhossain26&layout=compact&theme=tokyonight)
-
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=smnajmulhossain26&theme=tokyonight)
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=smnajmulhossain26&theme=tokyonight)
 
 ## 🤝 Connect with Me
 
